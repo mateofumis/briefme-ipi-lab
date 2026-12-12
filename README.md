@@ -14,6 +14,14 @@ BriefMe is a tiny AI assistant that reads your notifications and summarizes them
 
 A **Hardened mode** switch turns on the mitigations so you can compare the two behaviours.
 
+## Attack Demo
+
+A short visual walkthrough of the Indirect Prompt Injection attack against BriefMe, covering OTP exfiltration, tool abuse, the lethal trifecta, and security mitigations.
+
+https://github.com/user-attachments/assets/d996dfa5-f308-4907-a332-6450ac1cb03d
+
+**Full technical write-up:** [From a Notification to Data Exfiltration: Indirect Prompt Injection in an Android AI Assistant](https://www.mfumis.com/posts/indirect-prompt-injection-android-ai-assistant/)
+
 ## Project layout
 
 ```
