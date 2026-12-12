@@ -1,0 +1,9 @@
+# Never commit your Groq API key
+local.properties
+.gradle/
+build/
+app/build/
+.idea/
+*.iml
+*.apk
+captures/
